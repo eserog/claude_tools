@@ -1,0 +1,32 @@
+# Secrets and credentials: this repo is public, never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+credentials.json
+secrets.json
+secrets.*
+*.secret
+.npmrc
+.pypirc
+.netrc
+.aws/
+.ssh/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
